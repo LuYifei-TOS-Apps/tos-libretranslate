@@ -1,0 +1,33 @@
+{
+  "id": "libretranslate",
+  "recipe": "libretranslate-v1",
+  "version": "1.9.6.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-libretranslate#readme",
+  "official": "https://github.com/LibreTranslate/LibreTranslate",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "LibreTranslate",
+      "auth": "LibreTranslate contributors",
+      "descript": "Translate text locally between English and Spanish using a browser or HTTP API.",
+      "important": "Use port 18885 on a trusted network. The first start may need internet access to obtain the language models.",
+      "release_note": "Initial TOS package for LibreTranslate 1.9.6."
+    },
+    "zh-cn": {
+      "name": "LibreTranslate",
+      "auth": "LibreTranslate 贡献者",
+      "descript": "通过浏览器或 HTTP API 在 NAS 上进行英语和西班牙语互译。",
+      "important": "请在可信网络内使用 18885 端口。首次启动可能需要联网获取语言模型。",
+      "release_note": "首次发布 LibreTranslate 1.9.6 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "LibreTranslate",
+      "auth": "LibreTranslate 貢獻者",
+      "descript": "透過瀏覽器或 HTTP API 在 NAS 上進行英語與西班牙語互譯。",
+      "important": "請在可信網絡內使用 18885 連接埠。首次啟動可能需要連線取得語言模型。",
+      "release_note": "首次發佈 LibreTranslate 1.9.6 的 TOS 安裝套件。"
+    }
+  }
+}

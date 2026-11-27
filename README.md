@@ -18,4 +18,4 @@ LibreTranslate 在 NAS 上翻译文本。此安装包载入英语与西班牙语
 
 Compose 项目中名为 `models` 的 Docker 卷存放下载的模型。保留该卷，重建容器后便可继续使用同一份模型文件。
 
-[上游项目 / Upstream](https://github.com/LibreTranslate/LibreTranslate) · [API 文档 / API documentation](https://docs.libretranslate.com/api/)
+[隐私政策 / Privacy policy](PRIVACY.md) · [上游项目 / Upstream](https://github.com/LibreTranslate/LibreTranslate) · [API 文档 / API documentation](https://docs.libretranslate.com/api/)
